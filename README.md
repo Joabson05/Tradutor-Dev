@@ -4,6 +4,12 @@ Projeto criado seguindo a aula **"Google Tradutor Com React E Tailwind | Passo a
 Instrutor: **Rodolfo Mori**.  
 Vídeo referência: https://youtu.be/PIDu3fePvM8
 
+
+
+https://github.com/user-attachments/assets/99d8e327-8821-4748-893e-d82be7e5687e
+
+
+
 ---
 
 ## Sobre
