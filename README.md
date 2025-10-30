@@ -5,10 +5,7 @@ Instrutor: **Rodolfo Mori**.
 Vídeo referência: https://youtu.be/PIDu3fePvM8
 
 
-
-https://github.com/user-attachments/assets/99d8e327-8821-4748-893e-d82be7e5687e
-
-
+<img width="1355" height="641" alt="Captura de tela 2025-10-07 151435" src="https://github.com/user-attachments/assets/c0d389c8-608b-429d-ab12-3392d9048676" />
 
 ---
 
